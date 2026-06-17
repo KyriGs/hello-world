@@ -10,7 +10,7 @@ Run the greeter:
 python greet.py
 ```
 
-## Feautres
+## Features
 
 - Greets the user by name
 - Prints the current date
